@@ -9,16 +9,6 @@ const links = [
         src: "https://img.icons8.com/?size=100&id=467&format=png&color=ffffff", 
         alt: "GitHub" 
     },
-    { 
-        href: "https://raw.githubusercontent.com/nathan-au/resume/main/Nathan_Au_Resume.pdf", 
-        src: "https://img.icons8.com/?size=100&id=6459&format=png&color=ffffff", 
-        alt: "Resume" 
-    },
-    { 
-        href: "mailto:im.nathanau@gmail.com", 
-        src: "https://img.icons8.com/?size=100&id=492&format=png&color=ffffff", 
-        alt: "Email" 
-    }
 ]
 
 const linksContainer = document.getElementById("links-container")
