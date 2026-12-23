@@ -1,5 +1,45 @@
 const projects = [
     {
+        name: "Locked In Reader",
+        image_path: "assets/screen/placeholder_screen.png",
+        description: "macOS app that locks your Mac to a single PDF until a timer runs out.",
+        tech_stack: ["Swift", "SwiftUI", "AppKit", "PDFKit"],
+        modal_id: "lockedinreader_modal",
+        git_repo: "https://github.com/nathan-au/locked-in-reader"
+    },
+    {
+        name: "Interview Simulator",
+        image_path: "assets/screen/placeholder_screen.png",
+        description: "Hands-free voice interview practice with a local AI interviewer.",
+        tech_stack: ["Python", "FastAPI", "Silero VAD", "mlx-whisper", "Ollama", "Kokoro"],
+        modal_id: "intsim_modal",
+        git_repo: "https://github.com/nathan-au/int-sim"
+    },
+    {
+        name: "Macro Polo",
+        image_path: "assets/screen/placeholder_screen.png",
+        description: "Phone-based macro pad that triggers actions on your Mac over Wi-Fi.",
+        tech_stack: ["Python", "FastAPI", "JavaScript", "AppleScript"],
+        modal_id: "macropolo_modal",
+        git_repo: "https://github.com/nathan-au/macro-polo"
+    },
+    {
+        name: "REM Alarm",
+        image_path: "assets/screen/placeholder_screen.png",
+        description: "Alarm clock where you pick a number of sleep cycles instead of a wake time.",
+        tech_stack: ["Swift", "SwiftUI", "AlarmKit", "WidgetKit", "ActivityKit"],
+        modal_id: "remalarm_modal",
+        git_repo: "https://github.com/nathan-au/rem-alarm"
+    },
+    {
+        name: "Questrade Portfolio Tracker",
+        image_path: "assets/screen/placeholder_screen.png",
+        description: "Read-only script that prints your Questrade portfolio to the terminal.",
+        tech_stack: ["Python", "Questrade API", "OAuth", "requests"],
+        modal_id: "questradeportfoliotracker_modal",
+        git_repo: "https://github.com/nathan-au/questrade-portfolio-tracker"
+    },
+    {
         name: "Receipts, Payments & Growth",
         image_path: "assets/screen/receiptspaymentsandgrowth_screen.png",
         description: "Financial parsing tool with local AI assistant for freelancers.",
